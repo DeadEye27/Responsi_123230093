@@ -23,8 +23,8 @@ class ApiService {
 
     if (response.statusCode == 200) {
       final data = jsonDecode(response.body);
-
-      List results = data['results'];
+      print(response.body);
+      List results = data['meals'];
 
       return results
           .map((e) => ArticleModel.fromJson(e))

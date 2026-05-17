@@ -1,5 +1,5 @@
 class ArticleModel {
-  final int id;
+  final String id;
   final String strMeal;
   final String strMealThumb;
   final String strCountry;
@@ -14,7 +14,7 @@ class ArticleModel {
 
   factory ArticleModel.fromJson(Map<String, dynamic> json) {
     return ArticleModel(
-      id: json['id'],
+      id: json['id'] ?? '',
       strMeal: json['strMeal'] ?? '',
       strMealThumb: json['strMealThumb'] ?? '',
       strCountry: json['strCountry'] ?? '',
